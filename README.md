@@ -41,7 +41,7 @@ Um projeto Java que implementa o padrão Strategy para validar diferentes tipos 
 
 ## 📂 Estrutura do Projeto
 
-![Estrutura do projeto] (img/estrutura.png)
+![Estrutura do projeto] (./img/estrutura.png)
 ***
 
 ## 📝 Regras de Validação
@@ -68,3 +68,4 @@ Para adicionar um novo validador
 
 
 MIT License
+

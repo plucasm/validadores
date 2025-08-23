@@ -10,10 +10,10 @@ public class Main {
         System.out.println(validadorCNPJ.validar("01203512488")); //Retorna false para inválido
 
         String[] testes = {
-            "025.126.324-19", //CPF
-            "13.145.265/0001-65", //CNPJ
-            "pedro@gmail.com", //email
-            "(11) 99126-4578", //telefone
+            "025.126.324-19", //CPF inválido
+            "13.145.265/0001-65", //CNPJ inválido
+            "pedro@gmail.com", //email válido
+            "(11) 99126-4578", //telefone válido
             "pedro" //invalido
         };
 

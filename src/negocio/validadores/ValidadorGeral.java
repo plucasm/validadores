@@ -20,9 +20,9 @@ public class ValidadorGeral {
     public String validar(String dado) {
         for (ValidadorStrategy validador : validadores) {
             if (validador.validar(dado)) {
-                return validador.getTipo(); // Retorna o tipo quando achar
+                return " Tipo: " + validador.getTipo() + " - Válido";
             }
         }
-        return "Não identificado"; // Se nenhum validar
+        return " Tipo: Não identificado - Inválido";
     }
 }
